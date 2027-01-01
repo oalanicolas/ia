@@ -6,7 +6,7 @@ Se você está começando com agentes do Claude, comece por aqui.
 
 1. **[O que são Agentes](O%20que%20são%20Agentes.md)** - Entenda o conceito
 2. **[Como Usar](Como%20Usar.md)** - Aprenda o passo a passo
-3. **[Exemplos Simples](IA/Claude%20Code/agents/_Para%20Iniciantes/Exemplos%20Simples.md)** - Veja código real
+3. **[Exemplos Simples](Exemplos%20Simples.md)** - Veja código real
 4. **[Primeiro Projeto](Primeiro%20Projeto.md)** - Faça uma API completa
 5. **[Perguntas Frequentes](Perguntas%20Frequentes.md)** - Tire suas dúvidas
 
